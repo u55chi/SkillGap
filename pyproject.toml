@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillgap"
+version = "0.1.0"
+description = "A Flet app that analyzes live job postings in Austria and shows which in-demand skills you have, which you are missing, and what to learn first."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Darius-Andrei Schiopu" },
+    { name = "Maksymilian Loda" },
+]
+dependencies = [
+    "flet>=1.1.4",
+    "flet-charts>=1.1.4",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.0",
+    "python-dotenv>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.0",
+]
+
+[project.scripts]
+skillgap = "skillgap.ui.app:run_app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

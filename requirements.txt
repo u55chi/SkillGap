@@ -1,0 +1,10 @@
+# Core runtime dependencies
+flet==1.1.4
+flet-charts==1.1.4
+httpx==0.29.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+
+# Development, testing & linting
+pytest==9.2.0
+ruff==0.17.6

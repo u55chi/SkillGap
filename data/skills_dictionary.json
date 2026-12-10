@@ -1,0 +1,197 @@
+{
+  "version": "1.0",
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Programming",
+      "aliases": ["python", "python3"]
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "Databases",
+      "aliases": ["sql", "postgresql", "postgres", "mysql", "tsql", "t-sql", "sqlite"]
+    },
+    {
+      "id": "excel",
+      "name": "Excel",
+      "category": "Data & Analytics",
+      "aliases": ["excel", "microsoft excel", "ms excel", "vlookup", "pivot tables"]
+    },
+    {
+      "id": "power_bi",
+      "name": "Power BI",
+      "category": "Data & Analytics",
+      "aliases": ["power bi", "powerbi", "dax"]
+    },
+    {
+      "id": "tableau",
+      "name": "Tableau",
+      "category": "Data & Analytics",
+      "aliases": ["tableau"]
+    },
+    {
+      "id": "pandas",
+      "name": "Pandas",
+      "category": "Data & Analytics",
+      "aliases": ["pandas"]
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "category": "Data & Analytics",
+      "aliases": ["numpy"]
+    },
+    {
+      "id": "r",
+      "name": "R",
+      "category": "Programming",
+      "aliases": ["r programming", "r studio", "rstudio"]
+    },
+    {
+      "id": "machine_learning",
+      "name": "Machine Learning",
+      "category": "Data & Analytics",
+      "aliases": ["machine learning", "scikit-learn", "sklearn", "predictive modeling"]
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "category": "Data & Analytics",
+      "aliases": ["statistics", "statistical analysis", "a/b testing", "hypothesis testing", "statistik"]
+    },
+    {
+      "id": "data_visualization",
+      "name": "Data Visualization",
+      "category": "Data & Analytics",
+      "aliases": ["data visualization", "data visualisation", "datenvisualisierung", "dashboards"]
+    },
+    {
+      "id": "etl",
+      "name": "ETL / Data Pipelines",
+      "category": "Data & Analytics",
+      "aliases": ["etl", "elt", "data pipeline", "data pipelines", "dbt", "airflow"]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Tools & Practices",
+      "aliases": ["git", "github", "gitlab", "bitbucket", "version control"]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "Cloud & DevOps",
+      "aliases": ["docker", "containerization", "containers"]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "aliases": ["kubernetes", "k8s"]
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "category": "Cloud & DevOps",
+      "aliases": ["aws", "amazon web services"]
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure",
+      "category": "Cloud & DevOps",
+      "aliases": ["azure", "microsoft azure"]
+    },
+    {
+      "id": "gcp",
+      "name": "Google Cloud",
+      "category": "Cloud & DevOps",
+      "aliases": ["gcp", "google cloud", "google cloud platform"]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "category": "Cloud & DevOps",
+      "aliases": ["linux", "ubuntu", "bash", "shell scripting"]
+    },
+    {
+      "id": "ci_cd",
+      "name": "CI/CD",
+      "category": "Cloud & DevOps",
+      "aliases": ["ci/cd", "cicd", "github actions", "jenkins", "gitlab ci"]
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "category": "Programming",
+      "aliases": ["java", "spring", "spring boot"]
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Programming",
+      "aliases": ["javascript", "js", "ecmascript"]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "Programming",
+      "aliases": ["typescript", "ts"]
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "category": "Programming",
+      "aliases": ["c#", ".net", "dotnet", "asp.net"]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "Web & Frameworks",
+      "aliases": ["react", "reactjs", "react.js", "next.js", "nextjs"]
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "category": "Web & Frameworks",
+      "aliases": ["fastapi"]
+    },
+    {
+      "id": "rest_api",
+      "name": "REST APIs",
+      "category": "Web & Frameworks",
+      "aliases": ["rest", "rest api", "restful", "apis"]
+    },
+    {
+      "id": "testing",
+      "name": "Automated Testing",
+      "category": "Tools & Practices",
+      "aliases": ["pytest", "unit testing", "unittest", "automated testing", "tdd"]
+    },
+    {
+      "id": "agile",
+      "name": "Agile / Scrum",
+      "category": "Tools & Practices",
+      "aliases": ["agile", "scrum", "kanban", "jira"]
+    },
+    {
+      "id": "german",
+      "name": "German",
+      "category": "Communication & Languages",
+      "aliases": ["german", "deutsch", "deutschkenntnisse"]
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "category": "Communication & Languages",
+      "aliases": ["english", "englisch"]
+    },
+    {
+      "id": "communication",
+      "name": "Communication & Stakeholder Management",
+      "category": "Communication & Languages",
+      "aliases": ["stakeholder", "presentation", "communication skills", "kommunikation"]
+    }
+  ]
+}
