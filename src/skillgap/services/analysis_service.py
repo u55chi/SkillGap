@@ -54,10 +54,11 @@ class AnalysisService:
         query: SearchQuery,
         profile: UserProfile | None = None,
         use_sample_if_unconfigured: bool = True,
+        force_refresh: bool = False,
     ) -> MarketAnalysisReport:
         """Execute the end-to-end 'search role -> extract -> rank -> gap score' workflow."""
         active_profile = profile or self.load_profile()
-        cached_postings = self.cache.get(query)
+        cached_postings = None if force_refresh else self.cache.get(query)
         from_cache = cached_postings is not None
 
         if cached_postings is not None:

@@ -27,7 +27,7 @@
 
 #### Day 1–2: Environment, Adzuna Credentials & App Smoke Run (Both)
 - [x] Initialize project structure, `.venv`, dependencies, and task branches (`main`)
-- [ ] Clone/pull latest `main`, activate `.venv`, run `pytest` and `python main.py` locally (Both)
+- [x] Clone/pull latest `main`, activate `.venv`, run `pytest` and `python main.py` locally (Darius verified; Maksymilian pending)
 - [ ] Register free Adzuna developer account at [developer.adzuna.com](https://developer.adzuna.com/) and create local `.env` with `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` (Maksymilian, share test keys privately with Darius)
 - [ ] Verify one live Adzuna `at` (Austria) API response in Python and inspect real posting descriptions/salaries (Maksymilian)
 
@@ -41,11 +41,11 @@
 - [ ] Write unit tests with `httpx.MockTransport` covering success, pagination, timeouts, 429/5xx retries, and stale-cache fallback in `tests/test_data_layer.py`
 
 **Darius — Branch: `feat/ui-search-and-profile`**
-- [ ] Polish `app.py` shell: clean header bar showing active data mode (`Live API` / `Cached` / `Sample Mode`) and target role
-- [ ] Upgrade `SearchView`: add quick-pick role chips (*Data Analyst*, *Software Developer*, *ML Engineer*, *Backend Developer*) and Austrian city dropdown/suggestions (*Vienna*, *Graz*, *Linz*, *Salzburg*, *Innsbruck*, *All Austria*)
-- [ ] Add `force_refresh` toggle ("Bypass cache") and loading indicator (`ProgressRing`) during searches
-- [ ] Display user-friendly error banner/snackbar on `AdzunaAPIError` or empty results
-- [ ] Polish posting cards in `SearchView` with company, location, formatted EUR salary badge, and clickable `redirect_url` button to open the full Adzuna posting
+- [x] Polish `app.py` shell: clean header bar showing active data mode (`Live API` / `Cached` / `Sample Mode`) and target role
+- [x] Upgrade `SearchView`: add quick-pick role chips (*Data Analyst*, *Software Developer*, *ML Engineer*, *Backend Developer*) and Austrian city dropdown/suggestions (*Vienna*, *Graz*, *Linz*, *Salzburg*, *Innsbruck*, *All Austria*)
+- [x] Add `force_refresh` toggle ("Bypass cache") and loading indicator (`ProgressRing`) during searches
+- [x] Display user-friendly error banner/snackbar on `AdzunaAPIError` or empty results
+- [x] Polish posting cards in `SearchView` with company, location, formatted EUR salary badge, and clickable `redirect_url` button to open the full Adzuna posting
 
 ---
 
@@ -60,11 +60,11 @@
 - [ ] Add comprehensive unit tests in `tests/test_domain_layer.py` using realistic German + English Austrian job snippets
 
 **Darius — Branch: `feat/ui-search-and-profile` (continued)**
-- [ ] Upgrade `ProfileView`: add search input & category filter dropdown to quickly find skills from the catalog
-- [ ] Add inline proficiency controls (slider or 1–5 segmented selector) and a Delete/Remove button for each saved skill
-- [ ] Allow editing candidate name, default target role, and default Austrian location in `ProfileView`
-- [ ] Show immediate feedback banner + live updated Match Score badge whenever skills are added, updated, or removed
-- [ ] Verify profile persistence across app restarts (`local_data/user_profile.json`)
+- [x] Upgrade `ProfileView`: add search input & category filter dropdown to quickly find skills from the catalog
+- [x] Add inline proficiency controls (slider or 1–5 segmented selector) and a Delete/Remove button for each saved skill
+- [x] Allow editing candidate name, default target role, and default Austrian location in `ProfileView`
+- [x] Show immediate feedback banner + live updated Match Score badge whenever skills are added, updated, or removed
+- [x] Verify profile persistence across app restarts (`local_data/user_profile.json`)
 - [ ] Open PR & merge `feat/ui-search-and-profile` into `main` once `pytest` & `ruff check` pass (target: Day 11)
 
 #### Days 11–13: Parallel Feature Sprint 3
